@@ -1,5 +1,5 @@
-# 栗背林鴝
+# 栗背林鴝（已搬家）
 
-介紹臺灣特有種栗背林鴝的單頁網站，網址：https://fox122886.github.io/collared-bush-robin/
+網頁已移到 https://github.com/fox122886/animals
 
-照片取自維基共享資源，作者與授權標示於網頁頁尾。
+這個儲存庫只負責把舊網址轉到新頁面，已印出的 QR Code 靠它運作，請勿刪除或改名。
